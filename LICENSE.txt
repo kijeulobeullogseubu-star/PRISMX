@@ -1,0 +1,58 @@
+PRISMX Engine License Agreement
+Version 1.0
+
+Copyright (c) 2026 Pro Pick Games STUDIO. All rights reserved.
+
+1. Scope
+
+This license covers the compiled PRISMX Engine editor, tools, and runtime
+components distributed by Pro Pick Games STUDIO (the "Engine"). A "Project"
+is a game, application, video, or other work you create using the Engine.
+
+2. Commercial and non-commercial use
+
+Pro Pick Games STUDIO grants you a worldwide, non-exclusive, royalty-free
+license to install, copy, and use the Engine to develop, test, publish,
+distribute, and sell Projects. You may charge for your Projects and earn
+revenue from them without paying royalties to Pro Pick Games STUDIO.
+
+You retain your rights in the original content and code you create.
+This license does not transfer ownership of the Engine to you.
+
+3. Distribution of Projects
+
+You may reproduce and distribute the compiled runtime components needed
+to run your Project as part of that Project, including through third-party
+stores and distributors. You may authorize them to distribute those copies
+on your behalf. Recipients may install and use the included runtime to run
+the Project. Include this license with any distributed runtime, for example
+in the Project's legal notices folder.
+
+You do not need to include this license with rendered images, videos, or
+other outputs that contain no Engine software.
+
+Standalone redistribution of the Engine and distribution of the editor
+or development tools require separate written permission from Pro Pick
+Games STUDIO.
+
+4. Reverse engineering
+
+You may not reverse engineer, decompile, disassemble, or otherwise attempt
+to reconstruct the source code of the Engine, including any runtime
+distributed with a Project, except to the extent applicable law prohibits
+such a restriction.
+
+This restriction does not prevent you from debugging or profiling your
+own Project using the Engine's documented interfaces and tools.
+
+5. Third-party components and platform rights
+
+Third-party components remain subject to their respective licenses.
+This agreement does not limit any rights granted under those licenses
+or any rights granted by the platform's applicable terms of service.
+
+6. Warranty
+
+To the extent permitted by applicable law, the Engine is provided "as is"
+without warranties of any kind. Nothing in this agreement excludes rights
+or remedies that cannot lawfully be excluded.
